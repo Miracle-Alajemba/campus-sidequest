@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f7f8fa;
+  --ink: #141824;
+  --muted: #4a5268;
+  --accent: #4f46e5;
+}
+
+body {
+  background-color: var(--bg-paper);
+  background-image: radial-gradient(#d5dbe7 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Customize Solana Wallet Adapter button to match the tactile ink-border aesthetic */
+.wallet-adapter-button.csq-wallet-btn,
+.wallet-adapter-button-trigger {
+  background-color: #141824 !important;
+  color: #ffffff !important;
+  border: 2px solid #141824 !important;
+  border-radius: 0.75rem !important;
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  height: 2.75rem !important;
+  padding: 0 1rem !important;
+  box-shadow: 3px 3px 0 #4f46e5 !important;
+  transition: transform 0.15s ease !important;
+}
+
+.wallet-adapter-button.csq-wallet-btn:hover,
+.wallet-adapter-button-trigger:hover {
+  background-color: #23293d !important;
+  transform: translateY(-1px);
+}
