@@ -1,9 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { useState, type FormEvent } from "react";
 import {
   AlertCircle,
   Compass,
+  Download,
   Flame,
   Loader2,
   Search,
@@ -70,14 +72,21 @@ export function CampusSidequestApp() {
       {/* Header */}
       <header className="mb-8 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="inline-flex items-center gap-2 rounded-full border-2 border-[#141824] bg-white px-3.5 py-1.5 shadow-[2px_2px_0_#141824]">
-            <Compass className="h-4 w-4 text-[#4F46E5]" />
+          <div className="inline-flex items-center gap-2.5 rounded-full border-2 border-[#141824] bg-white py-1 pl-1.5 pr-3.5 shadow-[2px_2px_0_#141824]">
+            <Image
+              src="/campus-sidequest-logo.png"
+              alt="Campus Sidequest logo"
+              width={32}
+              height={32}
+              className="h-8 w-8 rounded-full object-contain"
+              priority
+            />
             <span className="font-display text-sm font-bold tracking-tight text-[#141824]">
               Campus Sidequest
             </span>
           </div>
 
-          <div className="flex items-center gap-2 text-xs font-semibold text-[#4A5268]">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#4A5268]">
             <span className="inline-flex items-center gap-1 rounded-full border border-[#E2E6F0] bg-white px-2.5 py-1">
               <Flame className="h-3.5 w-3.5 text-[#EA580C]" />
               Firecrawl
@@ -86,6 +95,14 @@ export function CampusSidequestApp() {
               <Sparkles className="h-3.5 w-3.5 text-[#7C3AED]" />
               Solana Devnet
             </span>
+            <a
+              href="/campus-sidequest-logo.png"
+              download="campus-sidequest-logo.png"
+              className="inline-flex items-center gap-1 rounded-full border border-[#141824] bg-white px-2.5 py-1 text-xs font-bold text-[#141824] transition-colors hover:bg-[#EEF2FF]"
+            >
+              <Download className="h-3.5 w-3.5 text-[#4F46E5]" />
+              Download logo
+            </a>
           </div>
         </div>
 
