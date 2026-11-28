@@ -5,7 +5,6 @@ import { useState, type FormEvent } from "react";
 import {
   AlertCircle,
   Compass,
-  Download,
   Flame,
   Loader2,
   Search,
@@ -95,14 +94,6 @@ export function CampusSidequestApp() {
               <Sparkles className="h-3.5 w-3.5 text-[#7C3AED]" />
               Solana Devnet
             </span>
-            <a
-              href="/campus-sidequest-logo.png"
-              download="campus-sidequest-logo.png"
-              className="inline-flex items-center gap-1 rounded-full border border-[#141824] bg-white px-2.5 py-1 text-xs font-bold text-[#141824] transition-colors hover:bg-[#EEF2FF]"
-            >
-              <Download className="h-3.5 w-3.5 text-[#4F46E5]" />
-              Download logo
-            </a>
           </div>
         </div>
 
